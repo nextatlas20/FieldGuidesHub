@@ -1,0 +1,2 @@
+- Manufacturer storage guidance, revision 4
+- Internal pack handling note FG-118
