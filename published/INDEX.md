@@ -1,0 +1,4 @@
+- field-power | Safety | noor
+- mesh-routing | Field Ops | hendrik
+- sensor-calibration | Software | mira
+- soldering-basics | Hardware | mira
